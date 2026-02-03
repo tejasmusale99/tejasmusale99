@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi, I'm Tejas 👋
 
-<!--
-**tejasmusale99/tejasmusale99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer with hands-on experience in building responsive,
+user-focused web applications using JavaScript and React.
+Currently strengthening advanced React concepts and testing practices.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- **Languages:** JavaScript (ES6+), HTML, CSS
+- **Frontend:** React, Tailwind CSS, Bootstrap
+- **Tools:** Git, GitHub, Vite, Parcel, VS Code
+
+---
+
+### 🚀 Featured Projects
+
+#### 🍔 Swiggy Clone (React + Redux)
+- Real-world food ordering UI
+- Cart management using Redux
+- API-based restaurant listing
+
+#### 👨‍💼 Employee Management System
+- Task assignment and tracking
+- Signature-based task submission
+- Clean and role-based UI
+
+---
+
+### 📫 Connect With Me
+- LinkedIn: [https://www.linkedin.com/in/tejas-musale-2a86b2171]
+- Email: tejasmusale99@gmail.com
